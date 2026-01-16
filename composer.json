@@ -1,0 +1,15 @@
+{
+    "name": "safiy/mabagnol-v3",
+    "autoload": {
+        "psr-4": {
+            "": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "mohamedAttefi",
+            "email": "attefimohamed0@gmail.com"
+        }
+    ],
+    "require": {}
+}
